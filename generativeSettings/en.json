@@ -34,32 +34,6 @@
       } ]
     },
     "defaultBannedPhraseMatchStrategy": "PARTIAL_MATCH",
-    "responsibleAiFilters": [ {
-      "category": "DANGEROUS_CONTENT",
-      "filterLevel": "MINIMAL_BLOCKING"
-    }, {
-      "category": "SEXUALLY_EXPLICIT_CONTENT",
-      "filterLevel": "MINIMAL_BLOCKING"
-    }, {
-      "category": "HARASSMENT",
-      "filterLevel": "MINIMAL_BLOCKING"
-    }, {
-      "category": "HATE_SPEECH",
-      "filterLevel": "MINIMAL_BLOCKING"
-    } ],
-    "defaultResponsibleAiFilters": [ {
-      "category": "DANGEROUS_CONTENT",
-      "filterLevel": "MINIMAL_BLOCKING"
-    }, {
-      "category": "SEXUALLY_EXPLICIT_CONTENT",
-      "filterLevel": "MODERATE_BLOCKING"
-    }, {
-      "category": "HARASSMENT",
-      "filterLevel": "MODERATE_BLOCKING"
-    }, {
-      "category": "HATE_SPEECH",
-      "filterLevel": "MODERATE_BLOCKING"
-    } ],
     "promptSecuritySettings": {
       "sensitivityLevel": 3,
       "minQueryLength": 15
